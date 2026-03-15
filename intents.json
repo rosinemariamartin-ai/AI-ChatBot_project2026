@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey"],
+      "responses": ["Hello! How can I help you today?"]
+    },
+    {
+      "tag": "order_status",
+      "patterns": ["Where is my order?", "Track my order"],
+      "responses": ["Please provide your order ID."]
+    },
+    {
+      "tag": "return_item",
+      "patterns": ["I want to return my item", "Return my product"],
+      "responses": ["Sure, I can help you return your item."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you"],
+      "responses": ["Goodbye! Have a great day!"]
+    }
+  ]
+}
